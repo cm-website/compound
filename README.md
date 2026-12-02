@@ -10,6 +10,6 @@ Marketing site for **Compound**, a business simulation game created by Chengxuan
 
 Get the app: https://play.google.com/store/apps/details?id=com.codingmind.compound
 
-Contact: hello@codingmind.com
+Contact: yinghyh@gmail.com
 
 To update the site, edit the files, commit and push to `main`. GitHub Pages redeploys automatically.
